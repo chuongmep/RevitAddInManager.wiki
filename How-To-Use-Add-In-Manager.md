@@ -21,6 +21,15 @@ NOTE: An error message will be displayed in the Notes field when it fails to loa
 - The default command description is displayed in the Description field. You can edit it or enter a new one. 
 
 ## Run an External Command 
+
+You can run an External Command through the main dialog after loading it. 
+- On the Loaded Commands tab, select a loaded External Command you want to run. 
+- Click "Run" button. 
+
+NOTE: If it fails to run the command, the error information will be listed in the Notes field.
+
+- You can also double click on a External Command node from the tree view to run the command. 
+
 ## Add an External Application 
 ## Remove an External Command or Application 
 ## Save External Command or Application to manifest file
