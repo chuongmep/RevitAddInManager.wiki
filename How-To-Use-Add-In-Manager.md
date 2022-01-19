@@ -79,18 +79,23 @@ Note: The faceless Add-In Manager runs the MRU(most recently used) command. If u
 
 ### Develop & Debug addins with Add-In Manager
 Here is a comparison of developing addin with/without Add-In Manager. The operations which requires much time are marked as red
+#### Launcher
 | without Add-In Manager| with Add-In Manager |
 | --- | --- |
 | Write code | Write code  |
 | Compile  | Compile  |
 | Launch Revit | Launch Revit |
 | Click "Add-ins" ->"External tools" ->launch your add-in|1. Launch Add-In Manager with simple keystrokes defined for Add-In Manager(UI mode); <br>2. Load the addin dll into AIM; <br>3. Double-click the command item to run it |
-| Find the add-in has some bugs, you will: | |
+#### Find the add-in has some bugs, you will:
+| without Add-In Manager| with Add-In Manager |
+| --- | --- |
 | Close Revit| |
 | Modify your code and compile | Modify your code and compile |
 | Open Revit | | 
 | Click "Add-ins" ->"External tools" ->launch your add-in | Launch your add-in with simple keystrokes defined for AIM(faceless mode) |
-| Add/rename/remove some EC/EA classes, you will: | |
+#### Add/rename/remove some EC/EA classes, you will:
+| without Add-In Manager| with Add-In Manager |
+| --- | --- |
 | Close Revit | |
 | Modify your code to add/rename/remove EC/EA classes and compile | Modify your code to add/rename/remove EC/EA classes and compile |
 | Modify your revit.ini or .addin file| |
