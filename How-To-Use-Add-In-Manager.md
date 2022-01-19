@@ -1,10 +1,5 @@
 Welcome to the RevitAddInManager wiki!
-## Copyright Information 
 
-© 2010 Autodesk, Inc.  All rights reserved.  
-All use of this Software is subject to the terms and conditions of the Autodesk End User License Agreement accepted upon installation of this Software and/or packaged with the Software.
-
-## What's New 
 ## Add an External Command 
 
 Add-In Manager can load an External Command to Revit by loading a .dll file that contains the External Command. 
