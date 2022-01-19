@@ -78,6 +78,22 @@ How to Debug addin with Faceless Add-In Manager? (Before go to next section, mak
 Note: The faceless Add-In Manager runs the MRU(most recently used) command. If user launches Revit, then run Add-In Manager faceless directly, Add-In Manager will turn to the UI mode automatically since there's no MRU command.
 
 ### Develop & Debug addins with Add-In Manager
+Here is a comparison of developing addin with/without Add-In Manager. The operations which requires much time are marked as red
+| without Add-In Manager| with Add-In Manager |
+| --- | --- |
+| Write code | Write code  |
+| Compile  | Compile  |
+| go to the manifest folder generate an .addin file manually:
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Assembly>%dllpath%\dllname.dll</Assembly>
+    <ClientId>a new guid, need to be generated with some tool/visual studio</ClientId>
+    <FullClassName>namespace.classname</FullClassName>
+    <Text>%displayname%</Text>
+    <Description>%description%</Description>
+  </AddIn>
+</RevitAddIns>| n/a |
 ## Glossary Terms 
 
 **ExternalCommand**
