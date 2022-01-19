@@ -9,7 +9,9 @@ Add-In Manager can load an External Command to Revit by loading a .dll file that
 - In the main dialog, click Load. 
 - In the Open dialog box, select the .dll file you want to load and click Open. 
 - The loaded .dll file with the External Command is listed on the Loaded Commands tab and selected by default. Click the .dll file, its path will be listed in the Notes field. 
+
 NOTE: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
+
 - On the Loaded Commands tab, click the External Command. 
 - The default command name is displayed in the Name field. You can edit it or enter a new name. 
 - The default command description is displayed in the Description field. You can edit it or enter a new one. 
