@@ -30,12 +30,58 @@ NOTE: If it fails to run the command, the error information will be listed in th
 
 - You can also double click on a External Command node from the tree view to run the command. 
 
-## Add an External Application 
-## Remove an External Command or Application 
+## Add an External Application
+
+Add-In Manager for Autodesk Revit can add an External Application to Revit by loading a .dll file that contains the External Application.
+- Click Add-Ins tab > External Tools > Add-In Manager. 
+- In the main dialog, click Load. 
+- In the Open dialog box, select the .dll file you want to load and click Open. 
+- The loaded .dll file with the External Application is displayed on the Loaded Applications tab and selected by default. Click the .dll file, its path will be displayed in the Notes field. 
+NOTE: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
+
+After Revit is restarted, the loaded External Application will run at the startup and close of Revit.
+
+## Remove an External Command or Application
+If an External Command or Application is no longer needed, you can remove it through Add-In Manager. You can remove only one External Application or Command each time. The corresponding .dll file is not deleted from the disk.
+- Click Add-Ins tab > External Tools > Add-In Manager. 
+- In the main dialog, on the Loaded Commands or Loaded Applications tab, click the .dll file that contains the External Command or Application you want to remove. 
+- Click Remove. The item you selected is removed from the list.
+
 ## Save External Command or Application to manifest file
+Revit supports the new .addin manifest registration mechanism. It's inconvenient to write a manifest file manually. With Add-In manager, you can do it easily
+- Click Add-Ins tab > External Tools > Add-In Manager. 
+- In the main dialog, on the Loaded Commands or Loaded Applications tab, all the commands/applications are checked by default. 
+- Uncheck any command/application that you don't want to save. (Optional) 
+- Click Save. 
+- The path of the saved .addin manifest file is shown in the "Note" text box 
+Note: If you still plan to modify and debug the addin, don't use this feature. Let the addin be managed by Add-In Manager until you finish the development and won't modify/debug the code any more.
+Reason: Every time Revit launches, it will read those Manifest files and load the addin DLLs into its AppDomain when execution. After that, the addin DLL is locked by the Revit process and you can't edit & compile the code as long as the Revit process exists
+
 ## Advanced
 ### Use Add-In Manager with hotkeysUse Add-In Manager with hotkeys
+Revit allows setting hotkeys to external tools. While Add-In Manager is also an external tool, user can set hotkeys to it to accelerate the operations.
+
+- Click Application Menu->Options. 
+- In the "User Interface" tab, click "Customize" button for "Keyboard shortcuts". 
+- In the "Keyboard Shortcuts" dialog, select "Add-Ins Tab" from the "Filter" drop-down list. 
+- Set hotkeys to External Tools: Add-In Manager(Manual Mode), say, "AA". 
+- Set hotkeys to External Tools: Add-In Manager(Manual Mode, Faceless), say, "SS". 
+- Close this dialog. Press "A" twice, the Add-In Manager dialog shows up! 
+
 ### Faceless mode of Add-In Manager
+Add-In Manager shows up to user with a dialog box, user must specify a command from the list for execution each time. When user is developing and debugging an single add-in for many times, he/she still has to specify the command before executing it, it's totally meaningless and unnecessary.
+With Add-In Manager Faceless mode, you can get rid of all the mouse operations and call the command quite easily!
+
+How to Debug addin with Faceless Add-In Manager? (Before go to next section, make sure you set hotkeys to Add-In Manager. In the following steps, I assume setting hotkey "AA" to Add-In Manager UI-mode and "SS" to Faceless-mode)
+
+- Write code and compile it; 
+- Launch Revit; 
+- Press key "A" twice (it's the hotkeys you set for Add-In Manager, you can set as you like) to Launch Add-In Manager UI-mode (with UI dialog showing up) 
+- Pick a command and run it; 
+- Find some bugs, return to code, edit and compile the code; 
+- Press key "S" twice to run the command just executed. You needn't wait for UI dialog and specify the command by mouse operations. 
+Note: The faceless Add-In Manager runs the MRU(most recently used) command. If user launches Revit, then run Add-In Manager faceless directly, Add-In Manager will turn to the UI mode automatically since there's no MRU command.
+
 ### Develop & Debug addins with Add-In Manager
 ## Glossary Terms 
 
