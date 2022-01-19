@@ -39,14 +39,14 @@ NOTE: If it fails to run the command, the error information will be listed in th
 ### Develop & Debug addins with Add-In Manager
 ## Glossary Terms 
 
-ExternalCommand
+**ExternalCommand**
 
 Autodesk Revit API enables you to add new commands to Autodesk Revit. These commands will be added to the External Tools in the Add-Ins tab. Through the API, External Commands have access to the Revit database, as well as the currently selected elements.
 
-ExternalApplication
+**ExternalApplication**
 
 Autodesk Revit API enables you to add External Applications which provide the same access as the ExternalCommand and also provide the ability to create new ribbon panels, pushdown buttons, pulldown buttons and react to application events.
 
-RevitAPI
+**RevitAPI**
 
 For more information about RevitAPI and Add-Ins, please reference to [RevitAPI forum](https://forums.autodesk.com/t5/revit-api-forum/bd-p/160)
