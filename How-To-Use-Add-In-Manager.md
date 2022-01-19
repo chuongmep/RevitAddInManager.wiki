@@ -83,17 +83,8 @@ Here is a comparison of developing addin with/without Add-In Manager. The operat
 | --- | --- |
 | Write code | Write code  |
 | Compile  | Compile  |
-| go to the manifest folder generate an .addin file manually:
-<?xml version="1.0" encoding="utf-8"?>
-<RevitAddIns>
-  <AddIn Type="Command">
-    <Assembly>%dllpath%\dllname.dll</Assembly>
-    <ClientId>a new guid, need to be generated with some tool/visual studio</ClientId>
-    <FullClassName>namespace.classname</FullClassName>
-    <Text>%displayname%</Text>
-    <Description>%description%</Description>
-  </AddIn>
-</RevitAddIns>| n/a |
+| Launch Revit | Launch Revit |
+|Click "Add-ins" ->"External tools" ->launch your add-in|1. Launch Add-In Manager with simple keystrokes defined for Add-In Manager(UI mode); <br>2. Load the addin dll into AIM; <br>3. Double-click the command item to run it |
 ## Glossary Terms 
 
 **ExternalCommand**
