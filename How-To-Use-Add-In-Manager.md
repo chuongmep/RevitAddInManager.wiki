@@ -9,7 +9,7 @@ Add-In Manager can load an External Command to Revit by loading a .dll file that
 - In the Open dialog box, select the .dll file you want to load and click Open. 
 - The loaded .dll file with the External Command is listed on the Loaded Commands tab and selected by default. Click the .dll file, its path will be listed in the Notes field. 
 
-NOTE: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
+_**NOTE**_: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
 
 - On the Loaded Commands tab, click the External Command. 
 - The default command name is displayed in the Name field. You can edit it or enter a new name. 
@@ -21,7 +21,7 @@ You can run an External Command through the main dialog after loading it.
 - On the Loaded Commands tab, select a loaded External Command you want to run. 
 - Click "Run" button. 
 
-NOTE: If it fails to run the command, the error information will be listed in the Notes field.
+_**NOTE**_: If it fails to run the command, the error information will be listed in the Notes field.
 
 - You can also double click on a External Command node from the tree view to run the command. 
 
@@ -49,7 +49,7 @@ Revit supports the new .addin manifest registration mechanism. It's inconvenient
 - Uncheck any command/application that you don't want to save. (Optional) 
 - Click Save. 
 - The path of the saved .addin manifest file is shown in the "Note" text box 
-Note: If you still plan to modify and debug the addin, don't use this feature. Let the addin be managed by Add-In Manager until you finish the development and won't modify/debug the code any more.
+_**Note**_: If you still plan to modify and debug the addin, don't use this feature. Let the addin be managed by Add-In Manager until you finish the development and won't modify/debug the code any more.
 Reason: Every time Revit launches, it will read those Manifest files and load the addin DLLs into its AppDomain when execution. After that, the addin DLL is locked by the Revit process and you can't edit & compile the code as long as the Revit process exists
 
 ## Advanced
