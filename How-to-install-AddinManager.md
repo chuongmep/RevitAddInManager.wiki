@@ -2,7 +2,11 @@ Step By Step:
 
 - Download file msi installer at [Last Release](https://github.com/chuongmep/RevitAddInManager/releases/latest)
 
-- Click next to continue:
+- A welcome starup, click next to continue:
+
+![InstallWelcome](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/InstallWelcome.png)
+
+- Click install to continue:
 
 ![next installer](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/InstallRealdy.png)
 
