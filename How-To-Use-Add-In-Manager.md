@@ -6,11 +6,11 @@ Add-In Manager can load an External Command to Revit by loading a .dll file that
 
 - Click Add-Ins tab > External Tools > Add-In Manager.
 
-![](https://github.com/chuongmep/RevitAddInManager/blob/master/pic/Revit_3h2Yrkpc0h.png)
+![](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/Addin.png)
 
-- In the main dialog, click Load.
+- In the main dialog, click Load assembly.
 
-![](https://github.com/chuongmep/RevitAddInManager/blob/master/pic/_Image_9044512f-8ec0-4f18-a18f-4ec98ead1974.png)
+![](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/AddinManager.png)
 
 - In the Open dialog box, select the .dll file you want to load and click Open. 
 - The loaded .dll file with the External Command is listed on the Loaded Commands tab and selected by default. Click the .dll file, its path will be listed in the Notes field. 
