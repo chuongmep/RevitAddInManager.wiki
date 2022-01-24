@@ -1,5 +1,5 @@
 ### Problem when user delete some dll in directory and want restore
-**Solution **:
+**Solution** :
 - Download last version at [Release Last](https://github.com/chuongmep/RevitAddInManager/releases/latest)
 - Open again file msi and click repair
 
