@@ -1,3 +1,16 @@
+### Get Start with Trace/Debug
+You can use trace/ debug to show output by click to button show/hide dockpanel or open AddinManager:
+![Revit_m2LbJWTGqC](https://user-images.githubusercontent.com/31106432/167472301-ca46f411-66a8-46cd-8716-adc76f4fee35.png)
+
+- Use in AddinManager tab Listener.
+
+![Revit_iYyZQIi2Lh](https://user-images.githubusercontent.com/31106432/167472343-24c37d28-03b8-483b-bb70-e168e37f1660.png)
+
+- Use in Dockpanel.
+
+![NoKS5nfKtL](https://user-images.githubusercontent.com/31106432/167472460-2393bfa3-a04e-4b70-9355-730455233388.png)
+
+
 ### Write a Debug/Trace
 ```cs
  [Transaction(TransactionMode.Manual)]
