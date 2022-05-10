@@ -53,4 +53,32 @@ Code example:
 ![Revit_eYEURiB6eM](https://user-images.githubusercontent.com/31106432/167472014-50a6c1e8-1d04-40b5-b77f-0646e0ec9391.png)
 
 ### Demo
-![DebugTraceDemo](https://user-images.githubusercontent.com/31106432/167470745-4994d374-c1f1-4316-a7b7-e12d53680255.gif)
+
+- Debug Propeties value of element and show property name, value: 
+```cs
+[Transaction(TransactionMode.Manual)]
+    public class TestElementInfo : IExternalCommand
+    {
+        public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
+        {
+            UIDocument uidoc = commandData.Application.ActiveUIDocument;
+            Reference r = uidoc.Selection.PickObject(ObjectType.Element, "Select an element");
+            Element element = uidoc.Document.GetElement(r);
+            Type type = element.GetType();
+            foreach (PropertyInfo propertyInfo in type.GetProperties())
+            {
+                try
+                {
+                    Debug.WriteLine($"Property: {propertyInfo.Name}:{propertyInfo.GetValue(element, null)}");
+                }
+                catch (Exception e)
+                {
+                    Debug.WriteLine($"Error Properties {propertyInfo.Name}: {e.Message}");
+                }
+            }
+            return Result.Succeeded;
+        }
+    }
+```
+![Revit_QpQBSrfv0C](https://user-images.githubusercontent.com/31106432/167680697-94a62f64-a4ff-41de-90a9-a2b408b66b3f.gif)
+
