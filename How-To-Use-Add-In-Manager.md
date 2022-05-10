@@ -35,8 +35,14 @@ _**NOTE**_: If it fails to run the command, the error information will be listed
 
 Add-In Manager for Autodesk Revit can add an External Application to Revit by loading a .dll file that contains the External Application.
 - Click Add-Ins tab > External Tools > Add-In Manager. 
-- In the main dialog, click Load. 
-- In the Open dialog box, select the .dll file you want to load and click Open. 
+- In the main dialog, click Load.
+
+![image](https://user-images.githubusercontent.com/31106432/167601965-a19294e5-babd-4f04-af2c-ef83b25033a4.png)
+
+- In the Open dialog box, select the .dll file you want to load and click Open.
+ 
+![image](https://user-images.githubusercontent.com/31106432/167602260-ff42497e-7286-41d4-9008-d5a1ebccf28f.png)
+
 - The loaded .dll file with the External Application is displayed on the Loaded Applications tab and selected by default. Click the .dll file, its path will be displayed in the Notes field. 
 NOTE: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
 
