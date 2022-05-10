@@ -27,7 +27,7 @@ You can run an External Command through the main dialog after loading it.
 - On the Loaded Commands tab, select a loaded External Command you want to run. 
 - Click "Run" button.
 
-![image](https://user-images.githubusercontent.com/31106432/167603587-0dd68972-e8d2-4ce8-af8f-df321b004b65.png)
+![image](https://user-images.githubusercontent.com/31106432/167604328-1d0025ca-5b74-4d0a-9652-444433da1a5f.png)
 
 _**NOTE**_: If it fails to run the command, the error information will be listed in the Notes field.
 
