@@ -12,6 +12,19 @@ You can use trace/ debug to show output by click to button show/hide dockpanel o
 
 
 ### Write a Debug/Trace
+You can use all function from micrsoft to [Debug](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0) or [Trace](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0) result
+#### Debug
+
+![image](https://user-images.githubusercontent.com/31106432/167761418-275edf9f-5215-4941-859c-be89a1c09b4d.png)
+![image](https://user-images.githubusercontent.com/31106432/167761461-be2cc115-c0bf-43e2-8802-b25c2539ad0d.png)
+![image](https://user-images.githubusercontent.com/31106432/167761538-e68d4b5a-2e54-4fd6-bdb0-3b5fb370c3e7.png)
+![image](https://user-images.githubusercontent.com/31106432/167761625-ff2d8048-c41d-4a05-a9c8-b3ff053f3114.png)
+#### Trace
+![image](https://user-images.githubusercontent.com/31106432/167761711-05970362-4f08-4dfd-a79f-5d96c39dae70.png)
+![image](https://user-images.githubusercontent.com/31106432/167761742-7c68fee6-90f2-4c41-b0ee-a8e376792440.png)
+![image](https://user-images.githubusercontent.com/31106432/167761762-874a1c6a-a564-476d-b64c-93372ea8bd2a.png)
+
+#### Example :
 ```cs
  [Transaction(TransactionMode.Manual)]
     public class DebugTrace : IExternalCommand
