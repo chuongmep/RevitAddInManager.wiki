@@ -46,6 +46,7 @@ Add-In Manager for Autodesk Revit can add an External Application to Revit by lo
 ![image](https://user-images.githubusercontent.com/31106432/167602260-ff42497e-7286-41d4-9008-d5a1ebccf28f.png)
 
 - The loaded .dll file with the External Application is displayed on the Loaded Applications tab and selected by default. Click the .dll file, its path will be displayed in the Notes field. 
+
 NOTE: An error message will be displayed in the Notes field when it fails to load the .dll file. Loading a .dll file will load any External Applications and External Commands it contains to Revit.
 
 After Revit is restarted, the loaded External Application will run at the startup and close of Revit.
@@ -57,6 +58,7 @@ If an External Command or Application is no longer needed, you can remove it thr
 - Click Remove. The item you selected is removed from the list.
 
 ![image](https://user-images.githubusercontent.com/31106432/167772011-a904e452-df30-40b8-8822-708698978202.png)
+
 Note : You can remove event class command and use **F5** from keyboard or can remove all by click to parrent of all class command.
 
 ## Save External Command or Application to manifest file
