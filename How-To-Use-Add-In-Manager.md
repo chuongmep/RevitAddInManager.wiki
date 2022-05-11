@@ -56,6 +56,9 @@ If an External Command or Application is no longer needed, you can remove it thr
 - In the main dialog, on the Loaded Commands or Loaded Applications tab, click the .dll file that contains the External Command or Application you want to remove. 
 - Click Remove. The item you selected is removed from the list.
 
+![image](https://user-images.githubusercontent.com/31106432/167772011-a904e452-df30-40b8-8822-708698978202.png)
+Note : You can remove event class command and use **F5** from keyboard or can remove all by click to parrent of all class command.
+
 ## Save External Command or Application to manifest file
 Revit supports the new .addin manifest registration mechanism. It's inconvenient to write a manifest file manually. With Add-In manager, you can do it easily
 - Click Add-Ins tab > External Tools > Add-In Manager. 
