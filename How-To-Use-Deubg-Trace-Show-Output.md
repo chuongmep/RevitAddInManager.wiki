@@ -14,15 +14,108 @@ You can use trace/ debug to show output by click to button show/hide dockpanel o
 ### Write a Debug/Trace
 You can use all function from micrsoft to [Debug](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0) or [Trace](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0) result
 #### Debug
+| Properties   |                                                                                                      |
+|--------------|------------------------------------------------------------------------------------------------------|
+|              |                                                                                                      |
+| AutoFlush    | Gets or sets a value indicating whether Flush() should be called on the Listeners after every write. |
+| IndentLevel  | Gets or sets the indent level.                                                                       |
+| IndentSize   | Gets or sets the number of spaces in an indent.                                                      |
 
-![image](https://user-images.githubusercontent.com/31106432/167761418-275edf9f-5215-4941-859c-be89a1c09b4d.png)
-![image](https://user-images.githubusercontent.com/31106432/167761461-be2cc115-c0bf-43e2-8802-b25c2539ad0d.png)
-![image](https://user-images.githubusercontent.com/31106432/167761538-e68d4b5a-2e54-4fd6-bdb0-3b5fb370c3e7.png)
-![image](https://user-images.githubusercontent.com/31106432/167761625-ff2d8048-c41d-4a05-a9c8-b3ff053f3114.png)
+| Methods                                                                                        |                                                                                                                                                      |
+|------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                                                                                |                                                                                                                                                      |
+| Assert(Boolean)                                                                                | Checks for a condition; if the condition is false, displays a message box that shows the call stack.                                                 |
+| Assert(Boolean, Debug+AssertInterpolatedStringHandler)                                         | Checks for a condition; if the condition is false, outputs a specified message and displays a message box that shows the call stack.                 |
+| Assert(Boolean, Debug+AssertInterpolatedStringHandler, Debug+AssertInterpolatedStringHandler)  | Checks for a condition; if the condition is false, outputs a specified message and displays a message box that shows the call stack.                 |
+| Assert(Boolean, String)                                                                        | Checks for a condition; if the condition is false, outputs a specified message and displays a message box that shows the call stack.                 |
+| Assert(Boolean, String, String)                                                                | Checks for a condition; if the condition is false, outputs two specified messages and displays a message box that shows the call stack.              |
+| Assert(Boolean, String, String, Object[])                                                      | Checks for a condition; if the condition is false, outputs two messages (simple and formatted) and displays a message box that shows the call stack. |
+| Close()                                                                                        | Flushes the output buffer and then calls the Close method on each of the Listeners.                                                                  |
+| Fail(String)                                                                                   | Emits the specified error message.                                                                                                                   |
+| Fail(String, String)                                                                           | Emits an error message and a detailed error message.                                                                                                 |
+| Flush()                                                                                        | Flushes the output buffer and causes buffered data to write to the Listeners collection.                                                             |
+| Indent()                                                                                       | Increases the current IndentLevel by one.                                                                                                            |
+| Print(String)                                                                                  | Writes a message followed by a line terminator to the trace listeners in the Listeners collection.                                                   |
+| Print(String, Object[])                                                                        | Writes a formatted string followed by a line terminator to the trace listeners in the Listeners collection.                                          |
+| Unindent()                                                                                     | Decreases the current IndentLevel by one.                                                                                                            |
+| Write(Object)                                                                                  | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection.                                               |
+| Write(Object, String)                                                                          | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection.                           |
+| Write(String)                                                                                  | Writes a message to the trace listeners in the Listeners collection.                                                                                 |
+| Write(String, String)                                                                          | Writes a category name and message to the trace listeners in the Listeners collection.                                                               |
+| WriteIf(Boolean, Debug+WriteIfInterpolatedStringHandler)                                       | If condition is true, writes a category name and message to the trace listeners in the Listeners collection.                                         |
+| WriteIf(Boolean, Debug+WriteIfInterpolatedStringHandler, String)                               | Writes a category name and message to the trace listeners in the Listeners collection if a specified condition is true.                              |
+| WriteIf(Boolean, Object)                                                                       | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.                        |
+| WriteIf(Boolean, Object, String)                                                               | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.    |
+| WriteIf(Boolean, String)                                                                       | Writes a message to the trace listeners in the Listeners collection if a condition is true.                                                          |
+| WriteIf(Boolean, String, String)                                                               | Writes a category name and message to the trace listeners in the Listeners collection if a condition is true.                                        |
+| WriteLine(Object)                                                                              | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection.                                               |
+| WriteLine(Object, String)                                                                      | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection.                           |
+| WriteLine(String)                                                                              | Writes a message followed by a line terminator to the trace listeners in the Listeners collection.                                                   |
+| WriteLine(String, Object[])                                                                    | Writes a formatted message followed by a line terminator to the trace listeners in the Listeners collection.                                         |
+| WriteLine(String, String)                                                                      | Writes a category name and message to the trace listeners in the Listeners collection.                                                               |
+| WriteLineIf(Boolean, Debug+WriteIfInterpolatedStringHandler)                                   | Writes a message to the trace listeners in the Listeners collection if a specified condition is true.                                                |
+| WriteLineIf(Boolean, Debug+WriteIfInterpolatedStringHandler, String)                           | Writes a category name and message to the trace listeners in the Listeners collection if a specified condition is true.                              |
+| WriteLineIf(Boolean, Object)                                                                   | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.                        |
+| WriteLineIf(Boolean, Object, String)                                                           | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.    |
+| WriteLineIf(Boolean, String)                                                                   | Writes a message to the trace listeners in the Listeners collection if a condition is true.                                                          |
+| WriteLineIf(Boolean, String, String)                                                           | Writes a category name and message to the trace listeners in the Listeners collection if a condition is true.                                        |
 #### Trace
-![image](https://user-images.githubusercontent.com/31106432/167761711-05970362-4f08-4dfd-a79f-5d96c39dae70.png)
-![image](https://user-images.githubusercontent.com/31106432/167761742-7c68fee6-90f2-4c41-b0ee-a8e376792440.png)
-![image](https://user-images.githubusercontent.com/31106432/167761762-874a1c6a-a564-476d-b64c-93372ea8bd2a.png)
+
+| Properties          |                                                                                   |
+|---------------------|-----------------------------------------------------------------------------------|
+|                     |                                                                                   |
+| AutoFlush           | Gets or sets whether Flush() should be called on the Listeners after every write. |
+| CorrelationManager  | Gets the correlation manager for the thread for this trace.                       |
+| IndentLevel         | Gets or sets the indent level.                                                    |
+| IndentSize          | Gets or sets the number of spaces in an indent.                                   |
+| Listeners           | Gets the collection of listeners that is monitoring the trace output.             |
+| UseGlobalLock       | Gets or sets a value indicating whether the global lock should be used.           |
+
+| Methods                               |                                                                                                                                                     |
+|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                       |                                                                                                                                                     |
+| Assert(Boolean)                       | Checks for a condition; if the condition is false, displays a message box that shows the call stack.                                                |
+| Assert(Boolean, String)               | Checks for a condition; if the condition is false, outputs a specified message and displays a message box that shows the call stack.                |
+| Assert(Boolean, String, String)       | Checks for a condition; if the condition is false, outputs two specified messages and displays a message box that shows the call stack.             |
+| Close()                               | Flushes the output buffer, and then closes the Listeners.                                                                                           |
+| Equals(Object)                        | Determines whether the specified object is equal to the current object.                                                                             |
+|                                       | (Inherited from Object)                                                                                                                             |
+| Fail(String)                          | Emits the specified error message.                                                                                                                  |
+| Fail(String, String)                  | Emits an error message, and a detailed error message.                                                                                               |
+| Flush()                               | Flushes the output buffer, and causes buffered data to be written to the Listeners.                                                                 |
+| GetHashCode()                         | Serves as the default hash function.                                                                                                                |
+|                                       | (Inherited from Object)                                                                                                                             |
+| GetType()                             | Gets the Type of the current instance.                                                                                                              |
+|                                       | (Inherited from Object)                                                                                                                             |
+| Indent()                              | Increases the current IndentLevel by one.                                                                                                           |
+| MemberwiseClone()                     | Creates a shallow copy of the current Object.                                                                                                       |
+|                                       | (Inherited from Object)                                                                                                                             |
+| Refresh()                             | Refreshes the trace configuration data.                                                                                                             |
+| ToString()                            | Returns a string that represents the current object.                                                                                                |
+|                                       | (Inherited from Object)                                                                                                                             |
+| TraceError(String)                    | Writes an error message to the trace listeners in the Listeners collection using the specified message.                                             |
+| TraceError(String, Object[])          | Writes an error message to the trace listeners in the Listeners collection using the specified array of objects and formatting information.         |
+| TraceInformation(String)              | Writes an informational message to the trace listeners in the Listeners collection using the specified message.                                     |
+| TraceInformation(String, Object[])    | Writes an informational message to the trace listeners in the Listeners collection using the specified array of objects and formatting information. |
+| TraceWarning(String)                  | Writes a warning message to the trace listeners in the Listeners collection using the specified message.                                            |
+| TraceWarning(String, Object[])        | Writes a warning message to the trace listeners in the Listeners collection using the specified array of objects and formatting information.        |
+| Unindent()                            | Decreases the current IndentLevel by one.                                                                                                           |
+| Write(Object)                         | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection.                                              |
+| Write(Object, String)                 | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection.                          |
+| Write(String)                         | Writes a message to the trace listeners in the Listeners collection.                                                                                |
+| Write(String, String)                 | Writes a category name and a message to the trace listeners in the Listeners collection.                                                            |
+| WriteIf(Boolean, Object)              | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.                       |
+| WriteIf(Boolean, Object, String)      | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.   |
+| WriteIf(Boolean, String)              | Writes a message to the trace listeners in the Listeners collection if a condition is true.                                                         |
+| WriteIf(Boolean, String, String)      | Writes a category name and message to the trace listeners in the Listeners collection if a condition is true.                                       |
+| WriteLine(Object)                     | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection.                                              |
+| WriteLine(Object, String)             | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection.                          |
+| WriteLine(String)                     | Writes a message to the trace listeners in the Listeners collection.                                                                                |
+| WriteLine(String, String)             | Writes a category name and message to the trace listeners in the Listeners collection.                                                              |
+| WriteLineIf(Boolean, Object)          | Writes the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.                       |
+| WriteLineIf(Boolean, Object, String)  | Writes a category name and the value of the object's ToString() method to the trace listeners in the Listeners collection if a condition is true.   |
+| WriteLineIf(Boolean, String)          | Writes a message to the trace listeners in the Listeners collection if a condition is true.                                                         |
+| WriteLineIf(Boolean, String, String)  | Writes a category name and message to the trace listeners in the Listeners collection if a condition is true.                                       |
 
 #### Example :
 ```cs
