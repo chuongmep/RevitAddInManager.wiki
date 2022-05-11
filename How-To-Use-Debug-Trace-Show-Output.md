@@ -188,3 +188,41 @@ Code example:
 ```
 ![Revit_QpQBSrfv0C](https://user-images.githubusercontent.com/31106432/167680697-94a62f64-a4ff-41de-90a9-a2b408b66b3f.gif)
 
+- Debug to test a **Element **is support [Location Curve](https://www.revitapidocs.com/2022/9dd6eb99-f105-a05f-dc1b-dfde17b8768c.htm) or not 
+```cs
+
+    [Transaction(TransactionMode.Manual)]
+    public class DebugAssert : IExternalCommand
+    {
+        public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
+        {
+            try
+            {
+                Reference r =
+                    commandData.Application.ActiveUIDocument.Selection.PickObject(ObjectType.Element,
+                        "Please pick an element");
+                Element element = commandData.Application.ActiveUIDocument.Document.GetElement(r);
+                GetCurve(element);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine(e.Message);
+            }
+
+            return Result.Succeeded;
+        }
+
+        public void GetCurve(Element element)
+        {
+            Debug.Assert(null != element.Location,
+                "expected an element with a valid Location");
+
+            LocationCurve lc = element.Location as LocationCurve;
+
+            Debug.Assert(null != lc,
+                "expected an element with a valid LocationCurve");
+        }
+    }
+```
+Result :
+![image](https://user-images.githubusercontent.com/31106432/167763222-d0dcdaf3-9a82-4632-8258-a4a8e400e85d.png)
