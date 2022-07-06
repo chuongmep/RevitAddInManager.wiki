@@ -4,7 +4,7 @@ Step By Step:
 
 ![image](https://user-images.githubusercontent.com/31106432/177457414-bd4ef5cb-4972-4c23-8616-9a983fbf0457.png)
 
-- A welcome starup, click next to continue:
+- A welcome startup, click next to continue:
 
 ![InstallWelcome](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/InstallWelcome.png)
 
