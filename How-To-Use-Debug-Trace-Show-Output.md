@@ -19,7 +19,8 @@ _Note _:
 
 - On the Output window:
 Show output from: Debug
-Right-click in the output window and ensure "Program output" is checked
+Right-click in the output window and ensure "Program output" is checked.
+
 ![image](https://user-images.githubusercontent.com/31106432/187175343-31bc1f1b-ee01-4d31-9527-80b0c522ed82.png)
 
 
