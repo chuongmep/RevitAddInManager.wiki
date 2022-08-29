@@ -3,9 +3,29 @@ You can use trace/ debug to show output by click to button show/hide dockpanel o
 
 ![image](https://user-images.githubusercontent.com/31106432/167780077-702b5925-9cde-4baf-8beb-a8fd72276743.png)
 
-_Note _: make sure you have it installed last version in [Release](https://github.com/chuongmep/RevitAddInManager/releases/latest).
+_Note _: 
+1. make sure you have it installed last version in [Release](https://github.com/chuongmep/RevitAddInManager/releases/latest).
 
-- Use in AddinManager tab Listener :  It will be useful in case you don't want use Dockpanel to see, resutl will show after excute a command and open again AddinManager.
+
+2. On Menu > tools > options > debugging > General:
+
+- Ensure "Redirect all output window text to the immediate window" is NOT checked
+
+- On Project Properties > Build:
+
+    Configuration: Debug
+    "Define DEBUG constant" is checked
+    "Define TRACE constant" is checked
+
+- On the Output window:
+Show output from: Debug
+Right-click in the output window and ensure "Program output" is checked
+![image](https://user-images.githubusercontent.com/31106432/187175343-31bc1f1b-ee01-4d31-9527-80b0c522ed82.png)
+
+
+### Use in AddinManager tab Listener
+
+It will be useful in case you don't want use Dockpanel to see, resutl will show after excute a command and open again AddinManager.
 
 ![Revit_iYyZQIi2Lh](https://user-images.githubusercontent.com/31106432/167472343-24c37d28-03b8-483b-bb70-e168e37f1660.png)
 
