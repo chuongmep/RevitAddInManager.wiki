@@ -34,3 +34,19 @@ Do Not Load: Cancels the request to load the file.
 - A button will show in tab addin with name Addin-Manager
 
 ![loaded addinmanager](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/Addin.png)
+
+👉 Resolved Windows protected your PC.
+
+![zHMOKxEzrn](https://user-images.githubusercontent.com/31106432/196066200-bbc08888-afc1-4e55-84d1-458b48b1d75a.png)
+
+Solution : 
+- Add file msi installer to zip file
+
+![image](https://user-images.githubusercontent.com/31106432/196066251-5e288192-7a93-46b3-bdd4-4aa24791062d.png)
+
+- Run msi in zip file :
+
+![image](https://user-images.githubusercontent.com/31106432/196066282-5d1f3bb0-7a57-4b36-9984-297207db10c8.png)
+
+- Do again step by step with start guideline on top 👆
+
