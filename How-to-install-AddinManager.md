@@ -44,9 +44,11 @@ Solution :
 
 ![ảnh](https://user-images.githubusercontent.com/31106432/200536305-717a7fdf-1970-43c8-936f-a41dcf93e23c.png)
 
-- Run msi in zip file :
+- Extract Zip file to folder :
 
-![image](https://user-images.githubusercontent.com/31106432/196066282-5d1f3bb0-7a57-4b36-9984-297207db10c8.png)
+![ảnh](https://user-images.githubusercontent.com/31106432/200537067-03458fd7-442e-44fd-a817-8d9a514bdd51.png)
 
-- Do again step by step with start guideline on top 👆
+- Do again step by step with start guideline on top  👆, run msi inside folder extracted.
+![ảnh](https://user-images.githubusercontent.com/31106432/200537201-548a238d-b989-4eda-b743-7c5f7086a135.png)
+
 
