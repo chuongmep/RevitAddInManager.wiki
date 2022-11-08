@@ -40,9 +40,9 @@ Do Not Load: Cancels the request to load the file.
 ![zHMOKxEzrn](https://user-images.githubusercontent.com/31106432/196066200-bbc08888-afc1-4e55-84d1-458b48b1d75a.png)
 
 Solution : 
-- Add file msi installer to zip file
+- Download zip file install
 
-![image](https://user-images.githubusercontent.com/31106432/196066251-5e288192-7a93-46b3-bdd4-4aa24791062d.png)
+![ảnh](https://user-images.githubusercontent.com/31106432/200536305-717a7fdf-1970-43c8-936f-a41dcf93e23c.png)
 
 - Run msi in zip file :
 
