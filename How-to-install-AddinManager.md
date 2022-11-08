@@ -35,7 +35,7 @@ Do Not Load: Cancels the request to load the file.
 
 ![loaded addinmanager](https://github.com/chuongmep/RevitAddInManager/blob/dev/pic/Addin.png)
 
-👉 Resolved Windows protected your PC.
+## Resolved Windows protected your PC.
 
 ![zHMOKxEzrn](https://user-images.githubusercontent.com/31106432/196066200-bbc08888-afc1-4e55-84d1-458b48b1d75a.png)
 
