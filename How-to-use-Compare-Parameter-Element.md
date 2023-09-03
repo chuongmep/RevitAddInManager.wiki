@@ -10,6 +10,7 @@
 
 - From ribbon, click to select two element.
 - Select two element you want compare : 
+- The use interface will show difference parameter between two element.
 
 # Result meaning : 
 
@@ -24,8 +25,17 @@
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/d141ed0e-5b73-4b0d-9ff4-d0b08f2b939d)
 
+# Toggle.
 
+Toggle will allow you can invert compare between Element1 with Element2 without reselsection.
 
+![Revit_jUVYuFhkIc](https://github.com/chuongmep/RevitAddInManager/assets/31106432/2f165042-7ca8-4b6b-85c1-e5bdaf53bce8)
 
+# Export Csv : 
+
+Export Csv will export also depend on your result result from textbox. Example, you want export `Area` value, you just need search Area and click export.In case you want export all parameter difference, just without no search.
+
+- SheetName : Element1-Element2
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/34fb6c36-dd17-4a90-9f02-249627849c53)
 
 
