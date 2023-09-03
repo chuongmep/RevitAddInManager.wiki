@@ -39,6 +39,11 @@ Toggle will allow you can invert compare between Element1 with Element2 without 
 Export Csv will export also depend on your result result from textbox. Example, you want export `Area` value, you just need search Area and click export.In case you want export all parameter difference, just without no search.
 
 - SheetName : Element1-Element2
+
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/34fb6c36-dd17-4a90-9f02-249627849c53)
 
+# Disclaimer
 
+This tool is just a quick look and a simple comparison, not a everything comparison, so feel free to collaborate if you need further customization.
+
+Enjoy Coding :) 
