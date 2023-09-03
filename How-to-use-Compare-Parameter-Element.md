@@ -10,7 +10,7 @@
 
 - From ribbon, click to select two element.
 - Select two element you want compare : 
-- The use interface will show difference parameter between two element.
+- The user interface will show difference parameter between two element.
 - Toggle to invert compare between two element selected.
 - Export to export result compared. 
 - Use context menu to select again or snoop from external tool.
