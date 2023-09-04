@@ -31,8 +31,20 @@ You can also utilize the context menu for further selections or utilize external
 
 # Result meaning : 
 
+1. Color Meaning
+
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/cb9822d2-15f7-4fac-b4b9-7a1015b5db11)
 
+2. Similarity Number Meaning:
+
+Cosine Similarity measures the cosine of the angle between two embeddings. When the embeddings are pointing in the same direction the angle between them is zero so their cosine similarity is 1 when the embeddings are orthogonal the angle between them is 90 degrees and the cosine similarity is 0 finally when the angle between them is 180 degrees the the cosine similarity is -1.
+
+![2675b5134883f1b43332b619f6fa5ba036264040](https://github.com/chuongmep/RevitAddInManager/assets/31106432/756ebef9-1cab-443a-aafd-9ce5b31dfd4b)
+
+Example : 
+- 🤧🤧 compare with 🤧 : Similarity score is 0.5
+- 😊😊😊compare with 😂 : similarity score is 0
+- -1 is another case.
 
 # Context Menu : 
 
