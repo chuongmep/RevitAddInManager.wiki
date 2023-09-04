@@ -41,6 +41,8 @@ Cosine Similarity measures the cosine of the angle between two embeddings. When 
 
 ![2675b5134883f1b43332b619f6fa5ba036264040](https://github.com/chuongmep/RevitAddInManager/assets/31106432/756ebef9-1cab-443a-aafd-9ce5b31dfd4b)
 
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/12847a89-0e4e-4114-b3e4-9149a1272df0)
+
 Example : 
 - 🤧🤧 compare with 🤧 : Similarity score is 0.5
 - 😊😊😊compare with 😂 : similarity score is 0
