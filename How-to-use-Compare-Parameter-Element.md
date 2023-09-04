@@ -48,18 +48,12 @@ To inspect both elements in more detail, you can use an external tool to snoop t
 
 The toggle feature enables you to invert the comparison between Element1 and Element2 without requiring reselection.
 
-![Revit_jUVYuFhkIc](https://github.com/chuongmep/RevitAddInManager/assets/31106432/2f165042-7ca8-4b6b-85c1-e5bdaf53bce8)
+![Revit_fwMaNDeZ4s](https://github.com/chuongmep/RevitAddInManager/assets/31106432/db01aa67-12d0-44a3-b74d-20eb9f08876e)
+
 
 # Export Csv : 
 
 Export Csv will export also depend on your result result from textbox. Example, you want export `Area` value, you just need search Area and click export.In case you want export all parameter difference, just without no search.
-
-- SheetName : Element1-Element2
-- Name : Parameter Name
-- Type : Parameter Type
-- Value 1 : Value of this parameter in Element1
-- Value 1 : Value of this parameter in Element2
-
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/34fb6c36-dd17-4a90-9f02-249627849c53)
 
