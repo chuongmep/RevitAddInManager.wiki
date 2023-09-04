@@ -1,3 +1,11 @@
+
+# Introduction 
+
+Basicly, this tool allow you quickly visualize difference parameter between two element in Revit.
+
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/33fedc7b-b9c4-4e57-9596-9c841ccd98ad)
+
+
 # User Interface Add-in: 
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/ff8604c1-3d5d-4334-a637-c5645a4c0694)
