@@ -4,16 +4,22 @@
 
 # User Interface Tool :
 
-![Revit_JdiIbPimOW](https://github.com/chuongmep/RevitAddInManager/assets/31106432/d087dd1a-8aaf-4719-a254-b2a983a0a43a)
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/8ce481d7-edc2-4762-ab81-582707ecd5f3)
+
 
 # How to Use this tool : 
+1. Selecting Elements:
+- Click on the ribbon to select two elements.
+- Choose the two elements you want to compare.
+2. Viewing Parameter Differences:
+- The user interface will display the differing parameters between the two selected elements.
+3. Inverting Comparison:
+- Toggle the option to invert the comparison between the two selected elements if needed.
+4. Exporting Comparison Results:
+- To save the compared results, use the "Export" function.
+5. Additional Options:
 
-- From ribbon, click to select two element.
-- Select two element you want compare : 
-- The user interface will show difference parameter between two element.
-- Toggle to invert compare between two element selected.
-- Export to export result compared. 
-- Use context menu to select again or snoop from external tool.
+You can also utilize the context menu for further selections or utilize external tools for in-depth analysis.
 
 # Result meaning : 
 
