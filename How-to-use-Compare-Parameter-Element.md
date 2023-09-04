@@ -55,7 +55,7 @@ The toggle feature enables you to invert the comparison between Element1 and Ele
 
 Export Csv will export also depend on your result result from textbox. Example, you want export `Area` value, you just need search Area and click export.In case you want export all parameter difference, just without no search.
 
-![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/34fb6c36-dd17-4a90-9f02-249627849c53)
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/13279d69-8e64-4675-8418-1f1550edce76)
 
 # Disclaimer
 
