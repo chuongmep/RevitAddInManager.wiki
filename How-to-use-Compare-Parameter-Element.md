@@ -23,20 +23,30 @@ You can also utilize the context menu for further selections or utilize external
 
 # Result meaning : 
 
-- Difference between instance parameter and type paramenter of two element 
-- The row have Color `Firebrick` meaning it is parameter exist in element1 but not exist in element2 
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/cb9822d2-15f7-4fac-b4b9-7a1015b5db11)
+
 
 # Context Menu : 
 
-- Select Element1 : Element with Value1 will select in Revit 
-- Select Element2 : Element with Value2 will select in Revit 
-- Snoop Element : The tool external will snoop two element.
+1. Selecting Element1:
 
-![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/d141ed0e-5b73-4b0d-9ff4-d0b08f2b939d)
+When you select "Element1," it will highlight the corresponding element with "Value1" in Revit.
+
+2. Selecting Element2:
+
+When you select "Element2," it will highlight the relevant element with "Value2" in Revit.
+
+![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/e4de82ff-4080-4697-b428-da1e9ff8660d)
+
+3. Snooping Elements:
+
+To inspect both elements in more detail, you can use an external tool to snoop their properties and attributes.
+
+![explorer_S7F9U3RHLT](https://github.com/chuongmep/RevitAddInManager/assets/31106432/cebd8763-9930-4889-9794-d4e7981177f1)
 
 # Toggle.
 
-Toggle will allow you can invert compare between Element1 with Element2 without reselsection.
+The toggle feature enables you to invert the comparison between Element1 and Element2 without requiring reselection.
 
 ![Revit_jUVYuFhkIc](https://github.com/chuongmep/RevitAddInManager/assets/31106432/2f165042-7ca8-4b6b-85c1-e5bdaf53bce8)
 
