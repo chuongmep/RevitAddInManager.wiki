@@ -74,6 +74,10 @@ The toggle feature enables you to invert the comparison between Element1 and Ele
 
 ![Revit_fwMaNDeZ4s](https://github.com/chuongmep/RevitAddInManager/assets/31106432/db01aa67-12d0-44a3-b74d-20eb9f08876e)
 
+Note : When you click toggle selection element also invert.
+
+![MagicGIF](https://github.com/chuongmep/RevitAddInManager/assets/31106432/83db18bc-0649-4285-a9fe-bdf899c420a7)
+
 
 # Export Csv : 
 
