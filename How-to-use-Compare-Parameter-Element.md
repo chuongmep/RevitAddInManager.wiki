@@ -58,7 +58,9 @@ When you select "Element1," it will highlight the corresponding element with "Va
 
 When you select "Element2," it will highlight the relevant element with "Value2" in Revit.
 
-![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/e4de82ff-4080-4697-b428-da1e9ff8660d)
+![Revit_jRoNnWmBLK](https://github.com/chuongmep/RevitAddInManager/assets/31106432/83538422-fe99-424c-b180-4199fbbba955)
+
+
 
 3. Snooping Elements:
 
