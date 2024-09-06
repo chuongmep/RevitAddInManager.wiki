@@ -1,7 +1,7 @@
 
 # Introduction 
 
-Basicly, this tool allow you quickly visualize difference parameter between two element in Revit.
+Basically, this tool allows you quickly visualize difference parameter between two elements in Revit.
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/33fedc7b-b9c4-4e57-9596-9c841ccd98ad)
 
@@ -10,12 +10,12 @@ Basicly, this tool allow you quickly visualize difference parameter between two 
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/ff8604c1-3d5d-4334-a637-c5645a4c0694)
 
-# User Interface Tool :
+# User Interface Tool:
 
 ![image](https://github.com/chuongmep/RevitAddInManager/assets/31106432/8ce481d7-edc2-4762-ab81-582707ecd5f3)
 
 
-# How to Use this tool : 
+# How to Use this tool: 
 1. Selecting Elements:
 - Click on the ribbon to select two elements.
 - Choose the two elements you want to compare.
@@ -29,7 +29,7 @@ Basicly, this tool allow you quickly visualize difference parameter between two 
 
 You can also utilize the context menu for further selections or utilize external tools for in-depth analysis.
 
-# Result meaning : 
+# Result meaning: 
 
 1. Color Meaning
 
